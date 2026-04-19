@@ -1,0 +1,18 @@
+Sales Forecasting Business Summary
+=================================
+Data range: 2022-01-01 to 2025-12-31
+Forecast horizon: 60 days
+
+Model performance (holdout test):
+- MAE: 15.99
+- RMSE: 20.36
+- MAPE: 5.04%
+
+Forecast highlights:
+- Total projected sales over next 60 days: 20785.47
+- Average projected daily sales: 346.42
+
+Business use:
+- Inventory: use the daily forecast to set reorder points and avoid stockouts.
+- Staffing: align labor hours with expected demand peaks.
+- Cash flow: estimate near-term revenue for budgeting and vendor payments.
